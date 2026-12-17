@@ -1,0 +1,42 @@
+{
+  "from": "Ana Ribeiro",
+  "to": "Caio Mendes",
+  "credits": [
+    {
+      "person": "Ana Ribeiro",
+      "production": "The Glass Menagerie",
+      "role": "Laura",
+      "year": 2015
+    },
+    {
+      "person": "Bruno Sales",
+      "production": "The Glass Menagerie",
+      "role": "Tom",
+      "year": 2015
+    },
+    {
+      "person": "Bruno Sales",
+      "production": "A Streetcar Named Desire",
+      "role": "Stanley",
+      "year": 2018
+    },
+    {
+      "person": "Caio Mendes",
+      "production": "A Streetcar Named Desire",
+      "role": "Mitch",
+      "year": 2018
+    },
+    {
+      "person": "Ana Ribeiro",
+      "production": "Antigone",
+      "role": "Antigone",
+      "year": 2021
+    },
+    {
+      "person": "Dora Lima",
+      "production": "Antigone",
+      "role": "Ismene",
+      "year": 2021
+    }
+  ]
+}
